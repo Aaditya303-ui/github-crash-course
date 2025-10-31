@@ -14,4 +14,6 @@ function remove18(){
 
 function newFeatureAdded(){
     console.log("New feature is added");
+    console.log("New feature is added 18");
+    console.log("New feature is added B");
 }
