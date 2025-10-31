@@ -11,3 +11,7 @@ function isAbove18(){
 function remove18(){
     console.log("Remove 18 function");
 }
+
+function newFeatureAdded(){
+    console.log("New feature is added");
+}
