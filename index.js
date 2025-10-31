@@ -7,3 +7,7 @@ function feature1(){
 function isAbove18(){
     console.log("Age is above 18");
 }
+
+function remove18(){
+    console.log("Remove 18 function");
+}
